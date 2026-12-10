@@ -1,10 +1,10 @@
 {
- "version": "1.15.0",
+ "version": "1.18.0",
  "api": 5,
  "platform": "win32",
- "file": "NP2-Link-Setup-1.15.0.exe",
- "size": 85926400,
- "sha256": "be4ab05a1a3a0552fba125a2705029edc5c126aac3d5cd8f625e12999dab329a",
- "url": "https://github.com/jgtslaterjr/np2-ui/releases/download/helper-v1.15.0/NP2-Link-Setup-1.15.0.exe",
- "publishedAt": "2026-12-05T15:15:02.784Z"
+ "file": "NP2-Link-Setup-1.18.0.exe",
+ "size": 85942784,
+ "sha256": "7491131eebb8ab8f74edb6f4ae93c2223361c632f43e1430c61fea747fbd5e4a",
+ "url": "https://github.com/jgtslaterjr/np2-ui/releases/download/helper-v1.18.0/NP2-Link-Setup-1.18.0.exe",
+ "publishedAt": "2026-12-10T22:11:23.701Z"
 }
